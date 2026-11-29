@@ -297,7 +297,7 @@ export const DEFAULT_INVITATION_CONFIG: InvitationConfig = {
       quote: '"Two souls, one destiny,\none beautiful beginning."',
       date: '04 December 2026',
       day: 'Friday',
-      time: '9.30 am',
+      time: '9.30 AM Onwards',
       isoStart: '20261204T093000',
       isoEnd: '20261204T143000',
       venueName: 'Telai Celebrations Hall',

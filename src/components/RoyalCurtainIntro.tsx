@@ -71,10 +71,10 @@ export const RoyalCurtainIntro: React.FC<RoyalCurtainIntroProps> = ({
           <OrnamentalDivider variant="floral" className="my-1" />
 
           <p className="font-cinzel text-[11.5px] tracking-[0.26em] uppercase text-[#F5D061] mt-1">
-            Bride-Side Royal Invitation
+            Royal Invitation From
           </p>
-          <p className="font-serif italic text-base text-[#FFF6D6]/90 mt-1">
-            From the {hostFamily}
+          <p className="font-royal text-base sm:text-lg font-semibold text-gold-foil tracking-wider mt-1">
+            {hostFamily}
           </p>
 
           {/* Royal Monogram Crest with Couple Cameo */}
@@ -130,10 +130,10 @@ export const RoyalCurtainIntro: React.FC<RoyalCurtainIntroProps> = ({
 
           <button
             type="button"
-            onClick={() => handleOpenClick(false)}
-            className="mt-3 text-[11.5px] font-sans text-[#FFE599]/70 hover:text-[#FFE599] underline underline-offset-4 transition-colors"
+            onClick={() => handleOpenClick(true)}
+            className="mt-3 text-xs sm:text-sm font-serif italic text-[#FFE599]/85 hover:text-[#FFE599] tracking-wide transition-colors cursor-pointer"
           >
-            Open without background music
+            ✦ Kindly tap above to view the wedding invitation ✦
           </button>
         </div>
       </div>

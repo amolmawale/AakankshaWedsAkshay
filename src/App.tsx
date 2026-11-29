@@ -199,7 +199,7 @@ export function App() {
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(122,12,28,0.45),rgba(14,1,3,0.96))]" />
         <div className="absolute top-8 left-8 text-left opacity-85">
           <p className="font-cinzel text-xs tracking-[0.3em] text-[#FFE599] uppercase">
-            ✦ Bride-Side Royal Wedding Invitation
+            ✦ Royal Wedding Invitation From {config.section01_opening.hostFamily}
           </p>
           <p className="font-royal text-lg text-gold-foil mt-1">
             Aakanksha &amp; Akshay • 04 Dec 2026
@@ -332,7 +332,7 @@ export function App() {
 
                   {/* Host Family (Bride's Side Perspective) */}
                   <p className="font-cinzel text-[9.5px] sm:text-[10.5px] tracking-[0.28em] uppercase text-[#F5D061]/80 mb-1">
-                    Bride-Side Royal Invitation
+                    Royal Invitation From
                   </p>
                   <h2 className="font-royal text-2xl sm:text-3xl font-bold text-gold-foil tracking-wider">
                     {config.section01_opening.hostFamily}
