@@ -180,7 +180,7 @@ export const DEFAULT_INVITATION_CONFIG: InvitationConfig = {
     inviteLine: 'request the pleasure of your gracious presence',
     subInviteLine: 'at the wedding celebrations of',
     brideFullName: 'AAKANKSHA SUDHIRRAO BIJWE',
-    groomFullName: 'AKASHAY VIJAYRAO SWALAKHE',
+    groomFullName: 'AKSHAY VIJAYRAO SAWALAKHE',
     showShortLine: true,
     shortLine: '"Two hearts, one beautiful beginning..."',
     heroImageUrl: '/photos/couple-chhatri-petals.jpg',
@@ -209,10 +209,10 @@ export const DEFAULT_INVITATION_CONFIG: InvitationConfig = {
   section04_groom: {
     enabled: true,
     tag: 'THE GROOM',
-    firstName: 'AKASHAY',
-    lastName: 'VIJAYRAO SWALAKHE',
+    firstName: 'AKSHAY',
+    lastName: 'VIJAYRAO SAWALAKHE',
     parentsLabel: 'Son of',
-    parentsNames: 'Vijay Swalakhe & Archana Swalakhe',
+    parentsNames: 'Vijay Sawalakhe & Archana Sawalakhe',
     imageUrl: '/photos/groom-portrait-main.jpg',
   },
 
@@ -284,7 +284,7 @@ export const DEFAULT_INVITATION_CONFIG: InvitationConfig = {
       showDirections: true,
       showCalendar: true,
       theme: 'haldi',
-      imageUrl: '/photos/bride-green-saree.jpg',
+      imageUrl: '/photos/bride-haldi-yellow-saree.jpg',
     },
     {
       id: 'section-10-wedding',
@@ -404,7 +404,7 @@ export const DEFAULT_INVITATION_CONFIG: InvitationConfig = {
     familyMembers: [
       'Mr. Sudhirrao Bijwe & Mrs. Arti Bijwe',
       'All Relatives & Friends of Bijwe Family',
-      'Swalakhe Family & Friends',
+      'Sawalakhe Family & Friends',
     ],
   },
 

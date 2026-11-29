@@ -110,7 +110,7 @@ export const CustomizerDrawer: React.FC<CustomizerDrawerProps> = ({
     { key: 'section01_opening', number: 'SECTION 01', title: 'Opening (Ganesh & Family)' },
     { key: 'section02_ganesh', number: 'SECTION 02', title: 'Ganesh Vandana' },
     { key: 'section03_bride', number: 'SECTION 03', title: 'Bride Introduction (Aakanksha)' },
-    { key: 'section04_groom', number: 'SECTION 04', title: 'Groom Introduction (Akashay)' },
+    { key: 'section04_groom', number: 'SECTION 04', title: 'Groom Introduction (Akshay)' },
     { key: 'section05_couple', number: 'SECTION 05', title: 'Couple Introduction' },
     { key: 'section06_savethedate', number: 'SECTION 06', title: 'Save The Date & Countdown' },
     { key: 'section13_memories', number: 'SECTION 13', title: 'Our Memories' },

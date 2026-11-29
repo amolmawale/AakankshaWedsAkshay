@@ -69,8 +69,8 @@ export function App() {
     if (config.section04_groom.imageUrl) {
       list.push({
         url: config.section04_groom.imageUrl,
-        title: 'THE GROOM — AKASHAY',
-        subtitle: 'Son of Vijay Swalakhe & Archana Swalakhe',
+        title: 'THE GROOM — AKSHAY',
+        subtitle: 'Son of Vijay Sawalakhe & Archana Sawalakhe',
       });
     }
     if (config.section05_couple.imageUrl) {

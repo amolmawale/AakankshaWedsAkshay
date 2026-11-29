@@ -117,11 +117,11 @@ export const RoyalCurtainIntro: React.FC<RoyalCurtainIntroProps> = ({
             <DiyaLamp size={36} />
           </div>
 
-          {/* Primary Open Button with Royal Sound */}
+          {/* Primary Open Button with Royal Sound (Pop-Up Animation on the same text/button) */}
           <button
             type="button"
             onClick={() => handleOpenClick(true)}
-            className="mt-1.5 sm:mt-2 group relative inline-flex items-center justify-center gap-2 sm:gap-2.5 px-5 sm:px-7 py-3 sm:py-3.5 rounded-full bg-gold-foil text-[#1E0206] font-cinzel font-bold text-xs sm:text-sm tracking-[0.16em] uppercase shadow-[0_6px_25px_rgba(212,175,55,0.5)] hover:shadow-[0_8px_32px_rgba(255,229,153,0.75)] hover:scale-[1.03] active:scale-95 transition-all"
+            className="mt-1.5 sm:mt-2 group relative inline-flex items-center justify-center gap-2 sm:gap-2.5 px-5 sm:px-7 py-3 sm:py-3.5 rounded-full bg-gold-foil text-[#1E0206] font-cinzel font-bold text-xs sm:text-sm tracking-[0.16em] uppercase animate-royal-popup hover:scale-110 active:scale-95 transition-transform cursor-pointer"
           >
             <Sparkles className="w-4 h-4 text-[#3D050E] shrink-0" />
             <span>Open Royal Invitation</span>
