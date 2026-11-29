@@ -213,7 +213,7 @@ export const DEFAULT_INVITATION_CONFIG: InvitationConfig = {
     lastName: 'VIJAYRAO SAWALAKHE',
     parentsLabel: 'Son of',
     parentsNames: 'Vijay Sawalakhe & Archana Sawalakhe',
-    imageUrl: '/photos/groom-portrait-main.jpg',
+    imageUrl: '/photos/groom-portrait-royal-kurta.jpg',
   },
 
   section05_couple: {
@@ -261,7 +261,7 @@ export const DEFAULT_INVITATION_CONFIG: InvitationConfig = {
       showDirections: true,
       showCalendar: true,
       theme: 'mehendi',
-      imageUrl: '/photos/bride-closeup-mehendi.jpg',
+      imageUrl: '/photos/bride-mehendi-green-saree.jpg',
     },
     {
       id: 'section-08-haldi',
